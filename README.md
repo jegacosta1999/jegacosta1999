@@ -1,17 +1,7 @@
+<div align="center" width="50">
 
+<img src="https://i.imgur.com/dTYwdG1.gif" alt="Welcome!" width="300"/>
 
-Hola mi nombre es Jhon Rosero
-💫 About Me:
- yo soy jhon acosta
-🤝 me gusta el futbol y salir de viaje
-🌱 mi trabajo actual es manejar un taxi en la ciudad de cali
+</div>
 
-🌐 Socials:
-Instagram Facebook email
-
-💻 Tech Stack:
-🧠 Lenguaje
-
-
-
-
+<div align="center">
